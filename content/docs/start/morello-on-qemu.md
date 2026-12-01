@@ -18,7 +18,7 @@ We will use the `cheribuild.py` script from the University of Cambridge to simpl
 On a Debian/Ubuntu host machine, you can install the packages required for the most commonly used cheribuild targets with:
 
 ```
-apt install autoconf automake libtool pkg-config clang bison cmake mercurial ninja-build samba flex texinfo time libglib2.0-dev libpixman-1-dev libarchive-dev libarchive-tools libbz2-dev libattr1-dev libcap-ng-dev libexpat1-dev libgmp-dev bc tzdata
+apt install autoconf automake libtool pkg-config clang bison cmake mercurial ninja-build samba flex texinfo time libglib2.0-dev libpixman-1-dev libarchive-dev libarchive-tools libbz2-dev libattr1-dev libcap-ng-dev libexpat1-dev libgmp-dev bc tzdata libslirp-dev
 ```
 
 For Morello Linux specifically, a few additional dependencies are needed:
@@ -67,4 +67,4 @@ Then ssh into the guest from the host with the same username and password you us
 ssh -p <port> root@localhost
 ```
 
-If you want SSH to listen on a specific port on the host machine, you can add the command-line option `--run/ssh-forwarding-port <port>` when you call `cheribuild.py`.
+If you want SSH to listen on a specific port on the host machine, you can add the command-line option `--run-morello-debian-on-cheri-linux/ssh-forwarding-port <port>` when you call `cheribuild.py`.
