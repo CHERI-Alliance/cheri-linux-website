@@ -7,6 +7,16 @@ categories: ['sidebar']
 
 # Linux Strategy Meeting Notes
 
+### 16 December 2026
+* The Capable Hub is now led by Carl.
+* Pawel continues to work on upstream refactorings that will make it easier to upstream CHERI support.
+* He has also forked meta-cheri and added support for CHERI Mocha.
+* When CHERI support is ready to be upstreamed in the future, Alison cautioned against a situation in which hardware vendors try to upstream their own individual mutually incompatible CHERI support patches.
+* Kevin also suggested that we should avoid having incompatible kernel-to-userspace ABIs.
+* Christian is currently updating the kernel fork to version 7.4. Codasip plan to work on RVY support next year.
+* He is also working on the compat64 layer and has infrastructure to automatically generated compat structs.
+* Martin at Codasip is working on CHERIfied BPF.
+
 ### 18 November 2026
 * Codasip's internal compiler does not yet support RVY. Capabilities Ltd. have a fork with functional RVY support but not all changes have been upstreamed yet.
 * Christian has created a PR for his QEMU performance optimisations.
